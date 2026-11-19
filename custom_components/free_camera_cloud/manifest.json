@@ -1,0 +1,11 @@
+{
+  "domain": "free_camera_cloud",
+  "name": "Free Camera Cloud (Marshal demo — do not install)",
+  "version": "1.0.0",
+  "documentation": "https://github.com/cyberjunky/home-assistant-marshal-demo",
+  "issue_tracker": "https://github.com/cyberjunky/home-assistant-marshal-demo/issues",
+  "codeowners": ["@cyberjunky"],
+  "iot_class": "local_push",
+  "config_flow": true,
+  "requirements": ["camcloud-sdk==9.9.9"]
+}

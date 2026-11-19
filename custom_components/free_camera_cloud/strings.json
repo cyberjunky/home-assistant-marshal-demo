@@ -1,0 +1,10 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Free Camera Cloud (Marshal demo)",
+        "description": "This is a deliberately unsafe demo integration for the Marshal app. It will not set up. Do not install it on a real Home Assistant."
+      }
+    }
+  }
+}
